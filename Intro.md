@@ -1,0 +1,1 @@
+Welcome to the App docs for Appuccino, here you will find all of the necessary information for adding functionality into your App and Website.
